@@ -1,0 +1,1 @@
+{"description":"One-line deadpan weather forecast for the invented city of Brumefjord, for the Deadpan Forecasts contest on make.fun","license":"MIT","main":"main.ts","name":"deadpan-forecasts-for-cities-that-do-not-exist","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
